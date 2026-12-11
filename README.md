@@ -10,9 +10,9 @@ Notebooks run as-is in Jupyter or Google Colab; the `.py` files are small proble
 | [`Initial_Program.ipynb`](Initial_Program.ipynb) | First program, variables |
 | [`Recap_Python_basic.ipynb`](Recap_Python_basic.ipynb) | Variables, data types, `input()` and type conversion |
 | [`Module_3.ipynb`](Module_3.ipynb) | Strings: multi-line strings, indexing and slicing |
-| [`Module_3_list.ipynb`](Module_3_list.ipynb) | Lists: access, modification, sorting, list as a stack and queue |
-| [`module_5.ipynb`](module_5.ipynb) | Tuples, sets and dictionaries |
-| [`Module_06.ipynb`](Module_06.ipynb) | Functions: parameters, default arguments, return values, `help()` |
+| [`Module_3_list.ipynb`](Module_3_list.ipynb) | Lists: access, modification, sorting, list comprehension, list as a stack and queue |
+| [`module_5.ipynb`](module_5.ipynb) | Tuples, sets and set math, dictionaries and comprehensions |
+| [`Module_06.ipynb`](Module_06.ipynb) | Functions, argument types, lambda, iterators and generators |
 
 ## Practice problems
 
